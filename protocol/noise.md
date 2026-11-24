@@ -4,6 +4,8 @@
 
 [Telegram: @ttjjda](https://t.me/ttjjda)&nbsp;<a href="https://t.me/whatsap_lab"><img src="../assets/telegram-group-qr.png" width="66" height="66" align="middle" alt="Telegram 交流群二维码 · Telegram group QR code (@whatsap_lab)"></a>
 
+演示地址 / Demo: [https://whatisaihelp.org/](https://whatisaihelp.org/)
+
 <a id="zh"></a>
 
 ## 中文

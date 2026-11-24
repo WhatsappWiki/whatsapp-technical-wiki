@@ -6,6 +6,8 @@
 
 ## Telegram Contact: [@ttjjda](https://t.me/ttjjda)&nbsp;<a href="https://t.me/whatsap_lab"><img src="assets/telegram-group-qr.png" width="66" height="66" align="middle" alt="Telegram 交流群二维码 · Telegram group QR code (@whatsap_lab)"></a>
 
+演示地址 / Demo: [https://whatisaihelp.org/](https://whatisaihelp.org/)
+
 [中文](#zh) · [English](#en) · [从这里开始](#start-here) · [Start Here](#start-here-en) · [技术目录](#technical-index) · [Topic Index](#technical-index-english) · [Contact](#contact)
 
 <a id="zh"></a>
