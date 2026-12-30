@@ -1,5 +1,9 @@
 # WhatsApp Technical Wiki · WhatsApp 技术知识库
 
+> **[彻底告别奸商“一号多卖”：谁也拿不走，只有你能登录](account-protection/anti-resale.md#zh)**
+>
+> **[End Account Multi-Selling for Good: Only You Can Log In](account-protection/anti-resale.md#en)**
+
 <a id="whatsapp-wiki--whatsapp-技术知识库"></a>
 
 <a id="contact"></a>
@@ -90,6 +94,8 @@
 ```text
 whatsapp-technical-wiki/
 ├── README.md
+├── account-protection/
+│   └── anti-resale.md
 ├── registration/
 ├── authentication/
 │   ├── README.md
@@ -221,6 +227,8 @@ Scope links point to existing articles or specific sections where available; top
 ```text
 whatsapp-technical-wiki/
 ├── README.md
+├── account-protection/
+│   └── anti-resale.md
 ├── registration/
 ├── authentication/
 │   ├── README.md
